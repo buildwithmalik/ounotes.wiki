@@ -32,7 +32,7 @@ Can't wait to see your contribution.
 
 ####  JavaScript ( optional )
 
-   The Firebase Cloud Functions part of the application uses JavaScript, and if you intend to contribute you might need to know it.
+   The Firebase Cloud Functions part of the application uses JavaScript.
 
 ## Setup and Configuration
 
