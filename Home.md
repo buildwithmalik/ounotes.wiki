@@ -18,6 +18,22 @@ So you get it, there's a bunch of names so to decrease this complexity we zeroed
 Ofcourse ! this is the whole reason we are open-source. Let's all get together and make an application for every university on the planet !
 Can't wait to see your contribution.
 
+### Pre-Requisites ( i.e what you need to know to contribute )
+
+####  Flutter
+
+   This one is obvious.
+
+####  Stacked Architecture
+
+   This is the architecture we used to build the application. 
+
+   Don't panic if you haven't heard this, just go through [this playlist on YouTube](https://www.youtube.com/watch?v=DO8le1W_HqQ&list=PLdTodMosi-BwM4XkagNwe4KADOMWQS5X-) and you're good to go
+
+####  JavaScript ( optional )
+
+   The Firebase Cloud Functions part of the application uses JavaScript, and if you intend to contribute you might need to know it.
+
 ## Setup and Configuration
 
 coming soon.. ( i only have 2 hands you see )
