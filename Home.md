@@ -18,6 +18,12 @@ So you get it, there's a bunch of names so to decrease this complexity we zeroed
 Ofcourse ! this is the whole reason we are open-source. Let's all get together and make an application for every university on the planet !
 Can't wait to see your contribution.
 
+**Page Contents**
+
+ * [Pre-Requisites](#pre-requisites--ie-what-you-need-to-know-to-contribute-)
+ * [Components](##components-of-the-application)
+ * [Download Links](#download-links)
+
 ### Pre-Requisites ( i.e what you need to know to contribute )
 
 ####  Flutter
@@ -80,6 +86,10 @@ The textbook definition is :
 This basically means we can run a function on one of Google's servers whenever an **event** is triggered. This **event** in our case is an admin uploading a document of a particular subject.
 
 When this event is triggered, Google gives us access to the information of the document changed in the database. Now, we can use this to determine its subject and accordingly retrieve data about which semesters and branches this subject is present. Based on this data we send out a notification to all the users in that particular semester and branch. For example **Programming in C++** is a subject for Semester 1 and CSE Branch students, so the notification would only received by those students.
+
+## Download Links
+
+<a href="https://play.google.com/store/apps/details?id=com.notes.ounotes"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200"></img></a>
 
 ## Setup and Configuration
 
