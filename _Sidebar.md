@@ -4,11 +4,13 @@
 # Requirements	
  [subtopic](Interfaces)	
 
+# Setup and Configuration	
+ [subtopic](Analysis-and-diagnostics)	
+
 # Architecture	
  [subtopic](Interfaces)	
 
-# Setup and Configuration	
- [subtopic](Analysis-and-diagnostics)	
+
 
 # Testing	
  [subtopic](Analysis-and-diagnostics)	
