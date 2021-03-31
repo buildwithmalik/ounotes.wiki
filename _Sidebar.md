@@ -4,6 +4,9 @@
 # Requirements	
  [subtopic](Interfaces)	
 
+# Architecture	
+ [subtopic](Interfaces)	
+
 # Setup and Configuration	
  [subtopic](Analysis-and-diagnostics)	
 
